@@ -40,7 +40,7 @@
 
 MAINS := main.cpp
 ALLSRC := $(wildcard *.cpp)
-SRC := $(filter-out $(MAINS),$(ALLSRC))
+SRC := $(filter-out $(MAINS) neurosim.cpp SubArray_bu.cpp,$(ALLSRC))
 ALLOBJ := $(ALLSRC:.cpp=.o)
 OBJ := $(SRC:.cpp=.o)
 

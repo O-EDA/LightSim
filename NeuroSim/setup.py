@@ -16,8 +16,8 @@ ext_modules = [
         'Bus.cpp'             ,'DeMux.cpp'            ,'FunctionUnit.cpp'           ,'MaxPooling.cpp'       ,'neurosim.cpp','Precharger.cpp',
         'SarADC.cpp'          ,'SRAMWriteDriver.cpp'  ,'Tile.cpp'                   ,'RecfgAdderTree.cpp'   ,'Multiplier.cpp'
         ],
-        # use the  pybind11 path in your computer
         
+    include_dirs=[pybind11.get_include()],
     language='c++',
     ),
 ]
